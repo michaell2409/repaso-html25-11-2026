@@ -146,6 +146,50 @@
   .card.boss p, .card.boss .tags { color: #0a0a0a; }
   .card.boss:hover { box-shadow: 12px 12px 0 #00f0ff; border-color: #0a0a0a; }
 
+  .stamp {
+    position: absolute;
+    top: 30px;
+    right: 6%;
+    border: 5px double #39ff14;
+    color: #39ff14;
+    padding: 8px 18px;
+    text-align: center;
+    transform: rotate(-14deg);
+    font-family: Impact, "Arial Black", sans-serif;
+    text-transform: uppercase;
+    box-shadow: 0 0 0 2px #0a0a0a inset;
+    animation: slam 0.6s ease-out 0.4s both;
+  }
+
+  .stamp .big { font-size: 44px; letter-spacing: 4px; line-height: 1; }
+  .stamp .small { font-family: "Courier New", monospace; font-size: 13px; font-weight: bold; text-transform: none; }
+
+  @keyframes slam {
+    0%   { transform: rotate(-14deg) scale(3); opacity: 0; }
+    70%  { transform: rotate(-14deg) scale(0.9); opacity: 1; }
+    100% { transform: rotate(-14deg) scale(1); opacity: 1; }
+  }
+
+  @media (max-width: 700px) {
+    .stamp { position: static; display: inline-block; margin-top: 24px; }
+  }
+
+  .mission {
+    grid-column: 1 / -1;
+    background: #39ff14;
+    color: #0a0a0a;
+    border: 2px solid #0a0a0a;
+    box-shadow: 10px 10px 0 #ff006e;
+    transform: rotate(0.8deg);
+    text-align: center;
+    padding: 26px 20px;
+  }
+  .mission .tag { font-weight: bold; letter-spacing: 4px; font-size: 14px; }
+  .mission .score { font-family: Impact, "Arial Black", sans-serif; font-size: 110px; line-height: 1; letter-spacing: 2px; }
+  .mission .line { font-family: Impact, "Arial Black", sans-serif; text-transform: uppercase; font-size: 30px; letter-spacing: 2px; }
+  .mission .goal { font-weight: bold; font-size: 15px; margin-top: 8px; }
+  .mission .goal span { background: #0a0a0a; color: #39ff14; padding: 2px 8px; }
+
   footer {
     text-align: center;
     margin-top: 60px;
@@ -175,6 +219,10 @@
   <div class="tape">// 2nd YEAR SMR · WEB APPLICATIONS</div>
   <h1>HTML<span>Review</span></h1>
   <p class="sub">handmade by <b>Michaell Torres</b> · no templates · no fear</p>
+  <div class="stamp">
+    <div class="big">Passed</div>
+    <div class="small">5.00 / 10 · 26-11-2026</div>
+  </div>
 </header>
 
 <main class="grid">
@@ -234,6 +282,13 @@
     <p>Everything together, from memory, the night before the exam.</p>
     <div class="tags">// boss level</div>
   </a>
+
+  <div class="mission">
+    <div class="tag">// FINAL BOSS DEFEATED</div>
+    <div class="line">Mission accomplished</div>
+    <div class="score">5.00</div>
+    <div class="goal">GOAL: 5 &nbsp;·&nbsp; RESULT: 5 &nbsp;·&nbsp; <span>EXAM PASSED ✓</span></div>
+  </div>
 
 </main>
 
