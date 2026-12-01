@@ -1,55 +1,22 @@
-# 🌸 Tipos de Flores 🌸
+# 💀 HTML Review
 
-> ✿ A tiny, cute HTML page full of flowers ✿ (◕‿◕)♡
+![Exam](https://img.shields.io/badge/EXAM-PASSED%205%2F10-39ff14?style=for-the-badge&labelColor=0a0a0a)
 
-Hiii~ welcome to my little flower garden! 🌷
-This is a school project I made in my HTML class to practice **tables** and **links**.
-It shows 9 different types of flowers, each with its name and a picture, all organized in a table. 💐
+HTML review exercises for my Web Applications exam (2nd year of the Microcomputer Systems and Networks vocational course, IES Lomo de la Herradura).
 
----
+Open `index.html` to see the cover page with every exercise.
 
-## 🌼 What's inside?
+| File | Topic |
+|---|---|
+| ejercicio1.html | Basic page structure |
+| ejercicio2.html | Text: headings, paragraphs, br, hr, sub and sup |
+| ejercicio3.html | Lists: ol, ul and dl, nested lists |
+| ejercicio4.html | Images: src, alt, width, title and paths |
+| ejercicio5.html | Links: external, internal, target and images as links |
+| ejercicio6.html | Tables: th, colspan, rowspan and cellpadding |
+| ejercicio7.html | Layout: div with id, float, width and clear |
+| simulacro.html | Final mock exam: everything together, from memory |
 
-| 🌹 Rosa | 🌺 Clavel | 🌸 Petunia |
-|:---:|:---:|:---:|
-| 💜 **Jacinto** | 🌿 **Gerardo** | 🌼 **Margarita** |
-| 💐 **Gladiolo** | 🦋 **Orquídea** | 🌷 **Tulipán** |
+The exercises are written by hand, exactly as I solved them (mistakes included).
 
----
-
-## 🎀 What I practiced
-
-- 🧸 **Tables** → `<table>`, `<tr>` and `<td>` to build the flower grid
-- 🔗 **Links** → `<a href="">` to connect pages
-- 🖼️ **Images** → `<img>` with `src` and `width`
-- 🎨 **Background color** → a soft pink page, because pink is cute ♡
-
----
-
-## 🌈 How to see it
-
-✨ **Live page:** https://michaell2409.github.io/some flowers 🥺🌸🪷💮🌺🥀🌹
-
-Or download the files and open `index.html` in your browser~ ٩(◕‿◕)۶
-
----
-
-## 🛠️ Made with
-
-- 💻 HTML only (no CSS, no JavaScript!)
-- 📝 Written by hand in Notepad
-- 💖 Lots of love and patience
-
----
-
-## 🐣 Author
-
-Made with ♡ by **Michaell Daniel Torres López**
-🏫 2º SMR · IES Lomo de la Herradura
-
----
-
-<p align="center">
-  🌸 Thanks for visiting my garden! 🌸<br>
-  (づ｡◕‿‿◕｡)づ
-</p>
+Author: Michaell Torres · [github.com/michaell2409](https://github.com/michaell2409)
